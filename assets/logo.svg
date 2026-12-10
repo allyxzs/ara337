@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="160" viewBox="0 0 820 160">
+<rect width="820" height="160" fill="#1a5276"/>
+<circle cx="110" cy="80" r="38" fill="#d6eaf8" stroke="#ffffff" stroke-width="2"/>
+<text x="110" y="89" font-family="DejaVu Sans, sans-serif" font-size="28" text-anchor="middle" fill="#1a5276">A</text>
+<circle cx="410" cy="80" r="38" fill="#d6eaf8" stroke="#ffffff" stroke-width="2"/>
+<text x="410" y="89" font-family="DejaVu Sans, sans-serif" font-size="28" text-anchor="middle" fill="#1a5276">B</text>
+<circle cx="710" cy="80" r="38" fill="#d5f5e3" stroke="#ffffff" stroke-width="2"/>
+<text x="710" y="89" font-family="DejaVu Sans, sans-serif" font-size="28" text-anchor="middle" fill="#27ae60">C</text>
+<line x1="152" y1="80" x2="364" y2="80" stroke="#ffffff" stroke-width="3"/>
+<polygon points="364,80 344,71 344,89" fill="#ffffff"/>
+<text x="258" y="66" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#ffffff">f</text>
+<line x1="452" y1="80" x2="664" y2="80" stroke="#ffffff" stroke-width="3"/>
+<polygon points="664,80 644,71 644,89" fill="#ffffff"/>
+<text x="558" y="66" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#ffffff">g</text>
+<text x="410" y="140" font-family="DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" fill="#aed6f1">ARA 337 — Teoria das Categorias · h = g ∘ f · Tudo é uma seta.</text>
+</svg>
