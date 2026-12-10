@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+<rect width="640" height="360" fill="#ffffff"/>
+<text x="320" y="34" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#1a5276">Diagrama comutativo: h = g &#x2218; f</text>
+<circle cx="120" cy="120" r="34" fill="#d6eaf8" stroke="#1a5276" stroke-width="2"/>
+<text x="120" y="127" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#1a5276">A</text>
+<circle cx="520" cy="120" r="34" fill="#d6eaf8" stroke="#1a5276" stroke-width="2"/>
+<text x="520" y="127" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#1a5276">B</text>
+<circle cx="320" cy="280" r="34" fill="#d5f5e3" stroke="#27ae60" stroke-width="2"/>
+<text x="320" y="287" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#27ae60">C</text>
+<line x1="158" y1="112" x2="478" y2="112" stroke="#1a5276" stroke-width="2"/>
+<polygon points="478,112 462,104 462,120" fill="#1a5276"/>
+<text x="320" y="100" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" fill="#1a5276">f : A &#x2192; B</text>
+<line x1="492" y1="148" x2="352" y2="252" stroke="#1a5276" stroke-width="2"/>
+<polygon points="352,252 370,246 360,262" fill="#1a5276"/>
+<text x="470" y="215" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" fill="#1a5276">g : B &#x2192; C</text>
+<line x1="148" y1="148" x2="288" y2="252" stroke="#27ae60" stroke-width="2"/>
+<polygon points="288,252 280,262 270,246" fill="#27ae60"/>
+<text x="170" y="215" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" fill="#27ae60">h = g &#x2218; f</text>
+<text x="320" y="335" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" fill="#555555">ARA 337 — Teoria das Categorias: tudo é uma seta.</text>
+</svg>
