@@ -1,0 +1,9 @@
+#!/bin/sh
+# ARA 337 — lançador: executa o programa em Racket.
+set -e
+DIR="$(cd "$(dirname "$0")/.." && pwd)"
+if ! command -v racket >/dev/null 2>&1; then
+  echo "racket não encontrado. Instale com: sudo apt install racket" >&2
+  exit 1
+fi
+exec racket "$DIR/src/main.rkt" "$@"
